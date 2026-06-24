@@ -1,0 +1,91 @@
+body 
+		{
+            background-image: url('assets/images/background.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            color: white;
+        }
+        h1 
+		{
+            text-align: center;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 36px;
+            color: #2e6da4;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+        }
+        .title-container 
+		{
+            background-color: #2e6da4; 
+			border : 3px solid black;
+            border-radius: 10px;
+			margin: 30px;
+            padding: 10px 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: box-shadow 0.3s;
+        }
+        .title-container:hover 
+		{
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+        .attractive 
+		{
+            color: #fff; 
+        }
+        section 
+		{
+            padding: 5% 0;
+            height: 100vh;
+        }
+        button 
+		{
+            margin: 5px;
+            background-color: #2e6da4;
+            border-color: #2e6da4;
+            color: #fff;
+            border-radius: 5px;
+            padding: 6px 12px;
+            font-weight: bold;
+        }
+        button:hover 
+		{
+            background-color: #1b4b72;
+        }
+        textarea 
+		{
+            padding: 3%;
+            border: 2px solid #2e6da4;
+            border-radius: 10px;
+            font-size: 16px;
+            resize: none;
+            color: #333;
+            width: 100%;
+        }
+        .flex-box 
+		{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; /* Added to wrap buttons to the next line if needed */
+        }
+        .div-container 
+		{
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            margin-bottom: 20px;
+        }
+        .attribution 
+		{
+            text-align: center;
+            margin-top: 20px;
+        }
+        .button-group 
+		{
+            display: flex;
+            justify-content: center;
+            margin: 10px;
+        }
